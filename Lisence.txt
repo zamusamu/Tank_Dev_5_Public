@@ -1,0 +1,9 @@
+Copyright (c) 2026 Samu Lahti. All rights reserved.
+
+This repository provides development builds for evaluation and testing purposes only.
+No license is granted to copy, modify, distribute, reverse-engineer, decompile,
+sublicense, or commercially exploit any files, builds, code, or assets contained
+herein without prior written permission from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED.
